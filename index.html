@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🎮  Tic Tac Toe</h1>
+
+  <!-- GAME CONTROLS -->
+  <div class="controls">
+
+    <select id="mode">
+      <option value="computer">🤖 VS Computer</option>
+      <option value="multi">👥 Multiplayer</option>
+    </select>
+
+    <select id="difficulty">
+      <option value="easy">Easy AI</option>
+      <option value="hard">Hard AI</option>
+    </select>
+
+    <select id="theme">
+      <option value="dark">Dark Theme</option>
+      <option value="light">Light Theme</option>
+      <option value="neon">Neon Theme</option>
+    </select>
+
+  </div>
+
+  <!-- STATUS -->
+  <div id="status">Player X Turn</div>
+
+  <!-- SCORE -->
+  <div class="scoreboard">
+    <div>❌ X Score : <span id="xScore">0</span></div>
+    <div>⭕ O Score : <span id="oScore">0</span></div>
+  </div>
+
+  <!-- BOARD -->
+  <div class="board" id="board">
+
+    <div class="cell" data-index="0"></div>
+    <div class="cell" data-index="1"></div>
+    <div class="cell" data-index="2"></div>
+
+    <div class="cell" data-index="3"></div>
+    <div class="cell" data-index="4"></div>
+    <div class="cell" data-index="5"></div>
+
+    <div class="cell" data-index="6"></div>
+    <div class="cell" data-index="7"></div>
+    <div class="cell" data-index="8"></div>
+
+  </div>
+
+  <!-- BUTTONS -->
+  <div class="buttons">
+    <button id="restart">🔄 Restart</button>
+    <button id="newGame">🆕 New Match</button>
+    <button id="muteBtn">🔇 Mute</button>
+    <button id="musicToggle">🎵 Music OFF</button>
+  </div>
+
+  <!-- VOLUME -->
+  <div class="volume-section">
+
+    <p>🎵 Music Volume</p>
+    <input type="range" id="musicVolume"
+           min="0" max="1" step="0.1" value="1">
+
+    <p>🎮 Effects Volume</p>
+    <input type="range" id="effectsVolume"
+           min="0" max="1" step="0.1" value="1">
+
+  </div>
+
+  <!-- KEYBOARD -->
+  <div class="keyboard">
+    ⌨️ Press 1-9 keys to play
+  </div>
+
+</div>
+
+<!-- AUDIO -->
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="bg.mp3" type="audio/mp3">
+</audio>
+
+<!-- CLICK -->
+<audio id="clickSound"
+src="https://assets.mixkit.co/active_storage/sfx/2571/2571-preview.mp3"></audio>
+
+<!-- WIN -->
+<audio id="winSound"
+src="https://assets.mixkit.co/active_storage/sfx/270/270-preview.mp3"></audio>
+
+<!-- DRAW -->
+<audio id="drawSound"
+src="https://assets.mixkit.co/active_storage/sfx/1435/1435-preview.mp3"></audio>
+
+<!-- HOVER -->
+<audio id="hoverSound"
+src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
